@@ -46,7 +46,7 @@ INSERT INTO Student VALUES
 
 INSERT INTO Course (CourseID, CourseName, Credits) VALUES 
 ('CS101', 'C Programming', 3),
-('C00001', 'Database Systems', 4), -- Thay đổi từ CS102 để khớp đề bài
+('C00001', 'Database Systems', 4), 
 ('BA201', 'Principles of Marketing', 3),
 ('ACC301', 'Financial Accounting', 3),
 ('CS103', 'Java Programming', 4);
